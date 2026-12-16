@@ -1,0 +1,25 @@
+AJEDREZ RE-CREATIVO  |  Universidad del Cauca · AFF
+
+1. Descomprime el ZIP. Abre publicar/index.html en Chrome, Edge o Firefox para recorrer el curso. Si ya te gusta el resultado puedes publicarlo directamente. El prompt sirve para regenerarlo o modificarlo con IA.
+
+2. Antes de publicar revisa el sílabo y la autorización para difundirlo. El PDF será público junto con el sitio. El diseño mantiene la propuesta virtual de 36 horas pendiente de validación frente a las 32 del microcurrículo. Comunica por el aula institucional el horario, el enlace de reunión y el canal privado de entrega.
+
+3. Entra a https://github.com e inicia sesión. Crea un repositorio nuevo con New repository. Nombre sugerido: ajedrez-aff. En GitHub Free usa Public y activa la opción de añadir README para crear la rama main. Pulsa Create repository.
+
+4. En Code elige Add file → Upload files. Arrastra SOLO estos cuatro archivos que están dentro de publicar
+   index.html
+   estilo.css
+   curso.js
+   Silabo.pdf
+No cargues la carpeta contenedora, el ZIP, el documento editable ni los registros de estudiantes. Selecciona Commit changes y confirma los cambios en main. En Code debes ver index.html al mismo nivel que README.md.
+
+5. Abre Settings → Pages → Build and deployment. En Source selecciona Deploy from a branch. Elige main y /(root). Pulsa Save. Si la configuración ya estaba guardada, revisa el despliegue en Actions. Al completarse, pulsa Visit site en Pages. El formato habitual es https://TU-USUARIO.github.io/ajedrez-aff/ si usaste el nombre sugerido.
+
+6. Prueba la dirección en el celular. Entra en la sesión 5, responde el reto, escribe una reflexión de prueba y marca revisada. Recarga, entra a Bitácora y descarga el TXT. Revisa el PDF y los enlaces de Lichess. Los recursos externos requieren internet. La web no entrega tareas automáticamente, no registra asistencia y no sincroniza dispositivos. La bitácora se almacena en el navegador cuando está disponible. Descárgala antes de cambiar de equipo o borrar datos. Usa Borrar datos locales en equipos compartidos.
+
+7. Para actualizar, conserva una copia. Edita index.html para cambiar textos y enlaces, estilo.css para el aspecto y curso.js para el comportamiento. Si cambias el orden de las respuestas de un reto, ajusta la comprobación en curso.js. Mantén actualizado Silabo.pdf. Sube los archivos modificados con los mismos nombres, confirma el cambio y revisa Actions. Si aparece 404 comprueba la rama, la carpeta y las minúsculas de index.html.
+
+8. Para usar el prompt abre PROMPT_MAESTRO.txt y copia la parte indicada en una conversación con una IA que pueda generar archivos. Adjunta Diseno_instruccional.docx. Si quieres conservar la página, adjunta también una copia comprimida de publicar. Especifica tus cambios al final. Prueba el resultado antes de sustituir los archivos en GitHub.
+
+Documentación de GitHub
+https://docs.github.com/es/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site

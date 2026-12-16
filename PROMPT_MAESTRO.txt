@@ -1,0 +1,27 @@
+PROMPT PARA CREAR O ACTUALIZAR EL CURSO VIRTUAL EN GITHUB PAGES
+
+Copia desde «Actúa» hasta el final y adjunta Diseno_instruccional.docx. Para actualizar el sitio existente adjunta además la carpeta publicar comprimida.
+
+Actúa como un equipo de diseño instruccional universitario, pedagogía de la motricidad humana, ajedrez educativo, accesibilidad digital y desarrollo web. Construye y entrégame un sitio web estático completo, en español de Colombia, listo para publicar en GitHub Pages. Lee íntegramente el documento adjunto, incluidas sus tablas, anexos e hipervínculos. Si adjunto el sitio existente, conserva su contenido vigente, sus enlaces internos y la compatibilidad de las bitácoras guardadas. Realiza las modificaciones que solicite al final.
+
+1. Fidelidad curricular
+Utiliza el documento como fuente principal. Para Ajedrez Re-Creativo, del Programa de Actividad Física Formativa de la Universidad del Cauca, conserva el núcleo de Formación Deportiva y su enfoque social, crítico y humanista. Integra corporeidad, interculturalidad, convivencia, autocuidado, autonomía y proyecto de vida en las tareas y preguntas. Respeta la propuesta de 12 sesiones de 120 minutos sincrónicos y 60 autónomos. Identifica por separado las 32 horas del microcurrículo y las 36 de la adaptación virtual sujeta a validación. Si reutilizo este prompt con otro diseño, adapta el título, las horas, la evaluación, los recursos y la cantidad de sesiones a la nueva fuente.
+No inventes fechas, docentes, avales, enlaces de reuniones, logos, créditos o certificaciones. Identifica en una nota docente cualquier vacío o contradicción. Conserva el sentido de los textos y las referencias.
+
+2. Experiencia del estudiante
+Crea una portada con nombre, programa, presentación, propósito, resultados, duración, recomendaciones de acceso y botón para empezar. Incluye navegación a sesiones, bitácora, evaluación y biblioteca. Ofrece una ruta con una tarjeta numerada por sesión, propósito, estado personal y enlaces anterior, siguiente y volver. Cada sesión debe contar con URL propia mediante fragmento navegable.
+Desarrolla cada ficha completa, con los resultados previstos, fundamentación, tiempos de cada momento, prácticas corporales adaptadas, interacción entre pares, reto, actividad autónoma paso a paso, producto, inclusión, seguridad, retroalimentación y pregunta reflexiva. Verifica las sumas de tiempo. Integra asignación de tareas, enseñanza recíproca, descubrimiento guiado y resolución de problemas.
+Incluye un reto interactivo por encuentro con opciones plausibles, explicación al responder y posibilidad de reintentar sin calificación. Ejemplo para la sesión 5: rey negro h8, rey blanco f6 y dama blanca g6, juegan negras. Ofrece mate o ahogado. Explica por qué es ahogado. Distingue los retos complementarios del texto oficial. Verifica cada posición y respuesta.
+Enlaza directamente la actividad pertinente de Lichess indicada en la fuente. Explica cómo realizarla, qué observar y cómo resolverla con papel, voz o tablero físico. Distingue acceso gratuito de licencia abierta. Conserva enlaces, autoría y licencias. Evita incrustaciones bloqueadas y recursos ficticios.
+
+3. Seguimiento
+Permite escribir reflexiones por sesión, marcar el avance, recuperar el texto en el mismo navegador mediante localStorage con manejo de errores, descargar una bitácora TXT en UTF-8 y borrar datos con confirmación. Explica al estudiante qué queda en su dispositivo y cómo compartir el archivo por el canal institucional. Protege la privacidad en equipos compartidos. Muestra la rúbrica, el producto final y los criterios participativos. La aprobación cualitativa corresponde al docente. No conviertas los aciertos, el rendimiento ajedrecístico o el progreso local en notas o asistencia.
+
+4. Diseño y desarrollo
+Usa HTML5 semántico, CSS y JavaScript nativo, archivos locales, rutas relativas y enlaces internos válidos desde la subcarpeta del repositorio. Mantén index.html en la raíz de publicación. No requieras servidor de aplicaciones, claves, paquetes, compilación ni servicios de pago. Diseña para celulares, tabletas y computadores con azul oscuro, fondo claro, acentos cálidos y motivos de ajedrez originales. Garantiza contraste, teclado, foco visible, etiquetas, mensajes accesibles y tablas legibles. No publiques información personal. No simules envíos, foros o registros remotos. Incluye una copia descargable del sílabo si la fuente permite generarla.
+
+5. Entrega verificable
+Devuelve un ZIP con una carpeta publicar que incluya index.html y todos los archivos necesarios. Fuera de ella incluye un instructivo para probar en local, publicar desde main y /(root) en GitHub Pages, verificar la URL y actualizar contenidos. Entrega el código funcional completo. Comprueba rutas, enlaces internos, número de sesiones, accesibilidad, retroalimentación, bitácora y navegación. Señala las pruebas que no hayas podido ejecutar. No publiques sin mi autorización.
+
+Cambios adicionales que deseo para esta versión:
+[Escribir aquí o dejar en blanco.]
